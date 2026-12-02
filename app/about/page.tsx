@@ -5,9 +5,9 @@ import Timeline from "@/components/Timeline";
 import Link from "next/link";
 
 export const metadata = {
-  title: "About Us | Ashtedo Akhada",
+  title: "About Us | Ashtedu Akhada",
   description:
-    "History and mission of Ashtedo Akhada — the heritage of Mardani Khel under Chhatrapati Shivaji Maharaj.",
+    "History and mission of Mardani Khel Ashtedu Akhada — the martial art fire lit in the age of Hindavi Swarajya.",
 };
 
 export default function AboutPage() {
@@ -17,7 +17,7 @@ export default function AboutPage() {
         <div className="absolute inset-0">
           <AkhadaImage
             src="/pics/shivaji-7.webp"
-            alt="About Ashtedo Akhada"
+            alt="About Mardani Khel Ashtedu Akhada"
             className="h-full w-full opacity-30"
             imgClassName="object-cover"
           />
@@ -32,9 +32,8 @@ export default function AboutPage() {
               Who We Are
             </h1>
             <p className="mt-5 max-w-2xl text-lg text-parchment-300">
-              Ashtedo Akhada is the National Governing Body for Ashtedo India —
-              steward of Mardani Khel, the martial fire lit in the age of
-              Hindavi Swarajya.
+              The only National Governing Body to control Mardani Khel Ashtedu
+              Akhada — the martial art fire lit in the age of Hindavi Swarajya.
             </p>
           </Reveal>
         </div>
@@ -45,14 +44,16 @@ export default function AboutPage() {
           <Reveal>
             <SectionHeading kicker="Mission" title="Preserve. Train. Unite." />
             <p className="mt-6 leading-relaxed text-parchment-500">
-              We exist to protect the authenticity of Ashtedo, standardize
-              training across affiliated states, and raise athletes who embody
-              the sudden, active spirit of the Maratha battlefield arts.
+              We exist to protect the authenticity of Mardani Khel Ashtedu
+              Akhada, standardize training across affiliated states, and raise
+              athletes who embody the sudden, active spirit of the Maratha
+              battlefield arts.
             </p>
             <p className="mt-4 leading-relaxed text-parchment-500">
               From school competitions recognized by SGFI to akhada drills with
-              lathi, talwar, dhal, and dan patta — every programme serves one
-              purpose: keep the warrior tradition alive.
+              lathi, talwar, dhal, dandpatta, shiv-vitta, bhovra, bhana, and
+              torni — every programme serves one purpose: keep the warrior
+              tradition alive.
             </p>
             <Link
               href="/contact"

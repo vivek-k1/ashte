@@ -2,8 +2,8 @@ import Reveal from "@/components/Reveal";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata = {
-  title: "Contact Us | Ashtedo Akhada",
-  description: "Contact the National Governing Body of Ashtedo India.",
+  title: "Contact Us | Ashtedu Akhada",
+  description: "Contact the National Governing Body of Mardani Khel Ashtedu Akhada.",
 };
 
 export default function ContactPage() {

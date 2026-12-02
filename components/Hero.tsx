@@ -34,7 +34,7 @@ export default function Hero() {
           transition={{ ...strike, delay: 0.05 }}
           className="font-heading text-xs font-semibold uppercase tracking-[0.45em] text-saffron-500"
         >
-          National Governing Body · Since the era of Hindavi Swarajya
+          National Governing Body Since the Era of Hindavi Swarajya
         </motion.p>
 
         <motion.h1
@@ -43,10 +43,8 @@ export default function Hero() {
           transition={{ ...strike, delay: 0.12 }}
           className="mt-5 max-w-4xl font-display text-4xl font-black uppercase leading-[1.05] tracking-wide text-parchment-100 sm:text-5xl md:text-6xl lg:text-7xl"
         >
-          <span className="block text-flame">Ashtedo Akhada</span>
-          <span className="mt-2 block text-parchment-100">
-            The Heritage of Mardani Khel
-          </span>
+          <span className="block text-parchment-100">The Heritage of Mardani Khel</span>
+          <span className="mt-2 block text-flame">Ashtedu Akhada</span>
         </motion.h1>
 
         <motion.p

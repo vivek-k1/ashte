@@ -23,9 +23,9 @@ const barlow = Barlow({
 });
 
 export const metadata: Metadata = {
-  title: "Ashtedo Akhada | The Heritage of Mardani Khel",
+  title: "Ashtedu Akhada | The Heritage of Mardani Khel",
   description:
-    "National Governing Body of Ashtedo India. Uniting mind, body, and soul through the traditional Indian martial art of Mardani Khel, rooted in the legacy of Chhatrapati Shivaji Maharaj.",
+    "National Governing Body since the era of Hindavi Swarajya. Uniting mind, body, and soul through Mardani Khel Ashtedu Akhada, forged in the spirit of Chhatrapati Shivaji Maharaj.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

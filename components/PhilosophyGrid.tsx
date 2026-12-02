@@ -33,12 +33,13 @@ export default function PhilosophyGrid() {
     <section className="relative bg-charcoal-900 py-20 texture-grain sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          kicker="The Ashet-do Concept"
-          title="Unity of Body, Mind & Soul"
+          kicker="The Mardani Khel Ashtedu Akhada Concept"
+          title="Unity of Body, Mind and Soul"
         />
         <p className="mt-4 max-w-2xl text-parchment-500">
-          Ashtedo is not sport alone — it is a martial path where every movement
-          binds flesh, will, and spirit into one strike.
+          The Mardani Khel Ashtedu Akhada is not sport alone — it is a martial
+          path where every movement binds flesh, will, and spirit into one
+          strike.
         </p>
 
         <StaggerGroup className="mt-14 grid gap-6 md:grid-cols-3" stagger={0.1}>

@@ -3,9 +3,9 @@ import AkhadaImage from "@/components/AkhadaImage";
 import AffiliatedStatesDirectory from "@/components/AffiliatedStatesDirectory";
 
 export const metadata = {
-  title: "Affiliated States | Ashtedo Akhada",
+  title: "Affiliated States | Ashtedu Akhada",
   description:
-    "48+ affiliated states and zones under Ashtedo Akhada — National Governing Body of Ashtedo India.",
+    "48+ affiliated states and zones under Mardani Khel Ashtedu Akhada.",
 };
 
 export default function AffiliatedStatesPage() {

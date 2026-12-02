@@ -28,10 +28,10 @@ export default function Navbar() {
           </span>
           <span className="flex flex-col leading-none">
             <span className="font-display text-lg font-bold tracking-wider text-parchment-100">
-              ASHTEDO AKHADA
+              MARDANI KHEL
             </span>
             <span className="font-heading text-[9px] uppercase tracking-[0.4em] text-saffron-500">
-              Mardani Khel
+              Ashtedu Akhada
             </span>
           </span>
         </Link>

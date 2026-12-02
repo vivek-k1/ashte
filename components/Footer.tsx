@@ -13,17 +13,17 @@ export default function Footer() {
               </span>
               <div className="leading-none">
                 <p className="font-display text-lg font-bold tracking-wider text-parchment-100">
-                  ASHTEDO AKHADA
+                  MARDANI KHEL
                 </p>
                 <p className="font-heading text-[9px] uppercase tracking-[0.4em] text-saffron-500">
-                  Mardani Khel
+                  Ashtedu Akhada
                 </p>
               </div>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-parchment-500">
-              National Governing Body of Ashtedo India. Preserving the warrior
-              heritage of Chhatrapati Shivaji Maharaj since the era of Hindavi
-              Swarajya.
+              National Governing Body of Mardani Khel Ashtedu Akhada.
+              Preserving the warrior heritage of Chhatrapati Shivaji Maharaj
+              since the era of Hindavi Swarajya.
             </p>
           </div>
 
@@ -84,10 +84,10 @@ export default function Footer() {
 
         <div className="mt-12 border-t border-charcoal-700 pt-6 text-center">
           <p className="font-heading text-xs uppercase tracking-[0.3em] text-parchment-500">
-            National Governing Body of Ashtedo India
+            National Governing Body of Mardani Khel Ashtedu Akhada
           </p>
           <p className="mt-2 text-xs text-parchment-500/70">
-            © {new Date().getFullYear()} Ashtedo Akhada. Jai Bhavani, Jai Shivaji.
+            © {new Date().getFullYear()} Mardani Khel Ashtedu Akhada. Jai Bhavani, Jai Shivaji.
           </p>
         </div>
       </div>

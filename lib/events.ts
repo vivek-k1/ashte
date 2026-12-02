@@ -23,7 +23,7 @@ export const events: EventItem[] = [
   },
   {
     img: "/event-gallery/12th-national-mp-ashte-akhada.jpg",
-    title: "12th National MP Ashtedo Akhada",
+    title: "12th National MP Ashtedu Akhada",
     place: "Madhya Pradesh",
     tag: "National",
     date: "Championship",
@@ -59,7 +59,7 @@ export const events: EventItem[] = [
   {
     img: "/event-gallery/national-technical-seminar.jpg",
     title: "National Technical Seminar",
-    place: "Mardani Khel — Ashtedo Akhada",
+    place: "Mardani Khel — Ashtedu Akhada",
     tag: "Seminar",
     date: "National",
   },

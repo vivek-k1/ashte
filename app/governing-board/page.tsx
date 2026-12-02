@@ -3,13 +3,14 @@ import Reveal, { StaggerGroup, StaggerItem } from "@/components/Reveal";
 import AkhadaImage from "@/components/AkhadaImage";
 
 export const metadata = {
-  title: "Governing Board | Ashtedo Akhada",
-  description: "Leadership of Ashtedo Akhada — photo and position of each board member.",
+  title: "Governing Board | Ashtedu Akhada",
+  description:
+    "President, Secretary, and executive members who steer Mardani Khel Ashtedu Akhada Bharat.",
 };
 
 const board = [
   {
-    name: "MP Sree Ramdasji Tadas",
+    name: "Ramdasji Tadas",
     role: "President",
     img: "/People/ramdasji-tadas.jpg",
   },
@@ -19,7 +20,7 @@ const board = [
     img: "/People/sambhaji-bhosale.jpg",
   },
   {
-    name: "Rajesh Talmale",
+    name: "Dr. Rajesh Talmale",
     role: "General Secretary",
     img: "/People/rajesh-talmale.jpg",
   },
@@ -79,8 +80,8 @@ export default function GoverningBoardPage() {
               Governing Board
             </h1>
             <p className="mt-4 max-w-2xl text-parchment-500">
-              The council that steers Ashtedo India — officers and executive
-              members of Mardani Khel / Ashtedu Akhada.
+              The council that steers Mardani Khel Ashtedu Akhada Bharat —
+              President, Secretary, and executive members.
             </p>
           </Reveal>
         </div>

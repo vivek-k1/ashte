@@ -36,7 +36,7 @@ export default function ContactForm() {
           <Reveal delay={0.1} className="mt-10">
             <AkhadaImage
               src="/pics/shivaji-hero.webp"
-              alt="Ashtedo Akhada"
+              alt="Mardani Khel Ashtedu Akhada"
               className="aspect-[16/10] w-full border border-charcoal-700"
             />
           </Reveal>

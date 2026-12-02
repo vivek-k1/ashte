@@ -5,8 +5,8 @@ import { Calendar, MapPin } from "lucide-react";
 import { events } from "@/lib/events";
 
 export const metadata = {
-  title: "Events | Ashtedo Akhada",
-  description: "Championships, trials, and heritage demonstrations by Ashtedo Akhada.",
+  title: "Events | Ashtedu Akhada",
+  description: "Championships, trials, and heritage demonstrations by Mardani Khel Ashtedu Akhada.",
 };
 
 export default function EventsPage() {
