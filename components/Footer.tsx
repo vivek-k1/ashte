@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Swords, Mail, Phone, MapPin, Share2 } from "lucide-react";
+import { Swords, Mail, Phone, MapPin, Share2, Globe } from "lucide-react";
+import { headOffice } from "@/lib/contact";
 
 export default function Footer() {
   return (
@@ -54,17 +55,55 @@ export default function Footer() {
               Contact
             </h3>
             <ul className="mt-4 space-y-3 text-sm text-parchment-300">
-              <li className="flex items-center gap-2">
-                <MapPin className="h-4 w-4 shrink-0 text-saffron-600" />
-                Kolhapur, Maharashtra, India
+              <li className="flex items-start gap-2">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-saffron-600" />
+                <span>
+                  <span className="block font-heading text-xs uppercase tracking-[0.2em] text-saffron-500">
+                    {headOffice.label}
+                  </span>
+                  <span className="mt-1 block text-parchment-100">{headOffice.name}</span>
+                  {headOffice.lines.map((line) => (
+                    <span key={line} className="block">
+                      {line}
+                    </span>
+                  ))}
+                </span>
               </li>
               <li className="flex items-center gap-2">
-                <Phone className="h-4 w-4 shrink-0 text-saffron-600" />
-                +91 00000 00000
+                <Globe className="h-4 w-4 shrink-0 text-saffron-600" />
+                <a
+                  href={headOffice.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-saffron-400"
+                >
+                  {headOffice.websiteLabel}
+                </a>
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="h-4 w-4 shrink-0 text-saffron-600" />
-                contact@ashtedoakhada.in
+                <a href={`mailto:${headOffice.email}`} className="hover:text-saffron-400">
+                  {headOffice.email}
+                </a>
+              </li>
+              <li className="flex items-start gap-2">
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-saffron-600" />
+                <span>
+                  <a href={headOffice.phoneHref} className="hover:text-saffron-400">
+                    Ph. {headOffice.phone}
+                  </a>
+                  <span className="mt-1 block">
+                    M.{" "}
+                    {headOffice.mobiles.map((mobile, i) => (
+                      <span key={mobile.href}>
+                        {i > 0 && ", "}
+                        <a href={mobile.href} className="hover:text-saffron-400">
+                          {mobile.label}
+                        </a>
+                      </span>
+                    ))}
+                  </span>
+                </span>
               </li>
             </ul>
             <div className="mt-5 flex gap-3">

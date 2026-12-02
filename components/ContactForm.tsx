@@ -1,10 +1,11 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { Mail, Phone, MapPin, Send } from "lucide-react";
+import { Mail, Phone, MapPin, Send, Globe } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 import Reveal from "@/components/Reveal";
 import AkhadaImage from "@/components/AkhadaImage";
+import { headOffice } from "@/lib/contact";
 
 export default function ContactForm() {
   const [sent, setSent] = useState(false);
@@ -18,19 +19,56 @@ export default function ContactForm() {
     <section className="bg-charcoal-950 py-16 sm:py-24">
       <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
         <div>
-          <SectionHeading kicker="Reach Us" title="Contact the Akhada" />
+          <SectionHeading kicker="Head Office" title="Contact the Akhada" />
           <Reveal className="mt-8 space-y-5">
             <p className="flex items-start gap-3 text-parchment-300">
               <MapPin className="mt-1 h-5 w-5 shrink-0 text-saffron-500" />
-              National Office — Kolhapur, Maharashtra, India
+              <span>
+                <span className="block font-heading text-sm uppercase tracking-[0.18em] text-parchment-100">
+                  {headOffice.name}
+                </span>
+                {headOffice.lines.map((line) => (
+                  <span key={line} className="block">
+                    {line}
+                  </span>
+                ))}
+              </span>
             </p>
             <p className="flex items-center gap-3 text-parchment-300">
-              <Phone className="h-5 w-5 shrink-0 text-saffron-500" />
-              +91 00000 00000
+              <Globe className="h-5 w-5 shrink-0 text-saffron-500" />
+              <a
+                href={headOffice.website}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-saffron-400"
+              >
+                {headOffice.websiteLabel}
+              </a>
             </p>
             <p className="flex items-center gap-3 text-parchment-300">
               <Mail className="h-5 w-5 shrink-0 text-saffron-500" />
-              contact@ashtedoakhada.in
+              <a href={`mailto:${headOffice.email}`} className="hover:text-saffron-400">
+                {headOffice.email}
+              </a>
+            </p>
+            <p className="flex items-start gap-3 text-parchment-300">
+              <Phone className="mt-0.5 h-5 w-5 shrink-0 text-saffron-500" />
+              <span>
+                <a href={headOffice.phoneHref} className="block hover:text-saffron-400">
+                  Ph. {headOffice.phone}
+                </a>
+                <span className="mt-1 block">
+                  M.{" "}
+                  {headOffice.mobiles.map((mobile, i) => (
+                    <span key={mobile.href}>
+                      {i > 0 && " · "}
+                      <a href={mobile.href} className="hover:text-saffron-400">
+                        {mobile.label}
+                      </a>
+                    </span>
+                  ))}
+                </span>
+              </span>
             </p>
           </Reveal>
           <Reveal delay={0.1} className="mt-10">

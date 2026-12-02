@@ -3,7 +3,8 @@ import ContactForm from "@/components/ContactForm";
 
 export const metadata = {
   title: "Contact Us | Ashtedu Akhada",
-  description: "Contact the National Governing Body of Mardani Khel Ashtedu Akhada.",
+  description:
+    "Head office of Mardani Khel–Ashtedu Akhada Federation of Bharat, Pauni, Dist. Bhandara.",
 };
 
 export default function ContactPage() {
@@ -20,7 +21,7 @@ export default function ContactPage() {
             </h1>
             <p className="mt-4 max-w-2xl text-parchment-500">
               Affiliation requests, coaching queries, and event partnerships —
-              write to the national office.
+              write to the head office in Pauni, Dist. Bhandara.
             </p>
           </Reveal>
         </div>
