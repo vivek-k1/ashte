@@ -5,7 +5,7 @@ import AffiliatedStatesDirectory from "@/components/AffiliatedStatesDirectory";
 export const metadata = {
   title: "Affiliated States | Ashtedu Akhada",
   description:
-    "48+ affiliated states and zones under Mardani Khel Ashtedu Akhada.",
+    "Affiliated state units of Mardani Khel–Ashtedu Akhada Federation of Bharat.",
 };
 
 export default function AffiliatedStatesPage() {
@@ -29,8 +29,8 @@ export default function AffiliatedStatesPage() {
               Affiliated States
             </h1>
             <p className="mt-4 max-w-2xl text-parchment-300">
-              A growing federation of state bodies and regional zones carrying
-              Mardani Khel across India — 48+ entries in the directory.
+              Mardani Khel–Ashtedu Akhada Federation of Bharat — affiliated
+              state units, with president, secretary, and address.
             </p>
           </Reveal>
         </div>

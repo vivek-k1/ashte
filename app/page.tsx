@@ -2,6 +2,7 @@ import Hero from "@/components/Hero";
 import PhilosophyGrid from "@/components/PhilosophyGrid";
 import Timeline from "@/components/Timeline";
 import WeaponsGrid from "@/components/WeaponsGrid";
+import FeaturedPhotos from "@/components/FeaturedPhotos";
 import EventsPreview from "@/components/EventsPreview";
 import AkhadaImage from "@/components/AkhadaImage";
 import Reveal from "@/components/Reveal";
@@ -34,6 +35,7 @@ export default function HomePage() {
 
       <Timeline />
       <WeaponsGrid />
+      <FeaturedPhotos />
       <EventsPreview />
 
       {/* Closing CTA */}

@@ -8,6 +8,13 @@ export type EventItem = {
 
 export const events: EventItem[] = [
   {
+    img: "/event-gallery/national-games-goa-2023.png",
+    title: "Shivkalin Mardani Khel — 37th National Games",
+    place: "Goa",
+    tag: "National Games",
+    date: "30 Oct – 03 Nov 2023",
+  },
+  {
     img: "/event-gallery/63-sgfi-national-championship.jpg",
     title: "63rd SGFI National Championship",
     place: "School Games Federation of India",
@@ -22,18 +29,11 @@ export const events: EventItem[] = [
     date: "National",
   },
   {
-    img: "/event-gallery/12th-national-mp-ashte-akhada.jpg",
-    title: "12th National MP Ashtedu Akhada",
-    place: "Madhya Pradesh",
-    tag: "National",
-    date: "Championship",
-  },
-  {
-    img: "/event-gallery/manipur-state-championship.jpg",
-    title: "Manipur State Championship",
-    place: "Manipur",
-    tag: "Competition",
-    date: "State",
+    img: "/featured/shivaji-warrior-poster.png",
+    title: "Shivkalin Mardani Khel",
+    place: "Heritage Poster",
+    tag: "Poster",
+    date: "Featured",
   },
   {
     img: "/event-gallery/haryana-state-championship.jpg",

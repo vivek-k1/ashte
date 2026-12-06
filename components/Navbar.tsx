@@ -4,7 +4,8 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Swords } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import BrandMark from "./BrandMark";
 
 const links = [
   { href: "/", label: "Home" },
@@ -23,9 +24,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 border-b border-saffron-700/30 bg-charcoal-950/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="group flex items-center gap-3">
-          <span className="clip-blade-sm flex h-10 w-10 items-center justify-center bg-gradient-to-br from-saffron-600 to-crimson-600">
-            <Swords className="h-5 w-5 text-charcoal-950" strokeWidth={2.5} />
-          </span>
+          <BrandMark className="h-11 w-11" />
           <span className="flex flex-col leading-none">
             <span className="font-display text-lg font-bold tracking-wider text-parchment-100">
               MARDANI KHEL

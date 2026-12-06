@@ -76,6 +76,33 @@ export default function AboutPage() {
         <Timeline />
       </section>
 
+      <section className="border-y border-saffron-700/20 bg-charcoal-950 py-16 sm:py-20">
+        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+          <Reveal>
+            <AkhadaImage
+              src="/brand/rajmudra.png"
+              alt="Rajmudra of Chhatrapati Shivaji Maharaj"
+              label="Rajmudra"
+              className="w-full border border-charcoal-700 bg-parchment-100 p-4 sm:p-6"
+              imgClassName="object-contain"
+            />
+          </Reveal>
+          <Reveal delay={0.08}>
+            <SectionHeading kicker="Royal Seal" title="Rajmudra" />
+            <p className="mt-5 leading-relaxed text-parchment-500">
+              The royal seal of Shahaji&apos;s son Shivaji — a living emblem of
+              Hindavi Swarajya. Its Sanskrit blessing declares that this mudra
+              shall grow like the waxing moon, be worshipped by the world, and
+              shine only for the wellbeing of the people.
+            </p>
+            <p className="mt-4 font-display text-sm italic leading-relaxed text-bronze-400">
+              Pratipaccandra-lekheva vardhiṣṇur viśva-vanditā —
+              Śāhasunoḥ śivasyaiṣā mudrā bhadrāya rājate.
+            </p>
+          </Reveal>
+        </div>
+      </section>
+
       <section className="bg-charcoal-900 py-20 texture-grain sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading

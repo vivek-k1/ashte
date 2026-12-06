@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { Swords, Mail, Phone, MapPin, Share2, Globe } from "lucide-react";
+import { Mail, Phone, MapPin, Share2, Globe } from "lucide-react";
 import { headOffice } from "@/lib/contact";
+import BrandMark from "./BrandMark";
 
 export default function Footer() {
   return (
@@ -9,9 +10,7 @@ export default function Footer() {
         <div className="grid gap-10 md:grid-cols-3">
           <div>
             <div className="flex items-center gap-3">
-              <span className="clip-blade-sm flex h-10 w-10 items-center justify-center bg-gradient-to-br from-saffron-600 to-crimson-600">
-                <Swords className="h-5 w-5 text-charcoal-950" strokeWidth={2.5} />
-              </span>
+              <BrandMark className="h-12 w-12" />
               <div className="leading-none">
                 <p className="font-display text-lg font-bold tracking-wider text-parchment-100">
                   MARDANI KHEL

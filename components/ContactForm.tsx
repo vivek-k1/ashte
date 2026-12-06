@@ -7,11 +7,34 @@ import Reveal from "@/components/Reveal";
 import AkhadaImage from "@/components/AkhadaImage";
 import { headOffice } from "@/lib/contact";
 
+const subjectLabels: Record<string, string> = {
+  affiliation: "State Affiliation",
+  training: "Training / Coaching",
+  events: "Events",
+  other: "General Inquiry",
+};
+
 export default function ContactForm() {
   const [sent, setSent] = useState(false);
 
   function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    const form = e.currentTarget;
+    const data = new FormData(form);
+    const name = String(data.get("name") ?? "").trim();
+    const email = String(data.get("email") ?? "").trim();
+    const subjectKey = String(data.get("subject") ?? "other");
+    const subjectLabel = subjectLabels[subjectKey] ?? "General Inquiry";
+    const message = String(data.get("message") ?? "").trim();
+
+    const mailtoSubject = encodeURIComponent(
+      `Ashtedu Akhada — ${subjectLabel} (${name})`,
+    );
+    const mailtoBody = encodeURIComponent(
+      `Name: ${name}\nEmail: ${email}\nSubject: ${subjectLabel}\n\n${message}`,
+    );
+
+    window.location.href = `mailto:${headOffice.email}?subject=${mailtoSubject}&body=${mailtoBody}`;
     setSent(true);
   }
 
@@ -73,9 +96,11 @@ export default function ContactForm() {
           </Reveal>
           <Reveal delay={0.1} className="mt-10">
             <AkhadaImage
-              src="/pics/shivaji-hero.webp"
-              alt="Mardani Khel Ashtedu Akhada"
-              className="aspect-[16/10] w-full border border-charcoal-700"
+              src="/brand/federation-logo.png"
+              alt="Ashtedu Mardani Akhada Federation of Bharat"
+              label="Federation Logo"
+              className="aspect-square w-full max-w-xs border border-charcoal-700 bg-charcoal-900 p-6"
+              imgClassName="object-contain"
             />
           </Reveal>
         </div>

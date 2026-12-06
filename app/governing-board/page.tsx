@@ -10,59 +10,79 @@ export const metadata = {
 
 const board = [
   {
-    name: "Ramdasji Tadas",
+    name: "MP Sree Ramdasji Tadas",
     role: "President",
-    img: "/People/ramdasji-tadas.jpg",
+    img: "/People/01-ramdasji-tadas.jpg",
+  },
+  {
+    name: "Rajesh Talmale",
+    role: "Secretary",
+    img: "/People/02-rajesh-talmale.jpg",
   },
   {
     name: "Dr. Sambhaji Bhosale",
     role: "Vice President",
-    img: "/People/sambhaji-bhosale.jpg",
+    img: "/People/03-sambhaji-bhosale.jpg",
   },
   {
-    name: "Dr. Rajesh Talmale",
-    role: "General Secretary",
-    img: "/People/rajesh-talmale.jpg",
+    name: "Sachin Humane",
+    role: "Social Media Head",
+    img: "/People/04-sachin-humane.jpg",
   },
   {
-    name: "Raj Kumar",
-    role: "Secretary General",
-    img: "/People/raj-kumar.jpg",
+    name: "Dr. Sharadh Surywanshi",
+    role: "Joint Secretary",
+    img: "/People/05-sharadh-surywanshi.jpg",
   },
   {
-    name: "Dharmendra Gurjar",
-    role: "Executive Member",
-    img: "/People/dharmendra-gurjar.jpg",
+    name: "Dr. Vivekji Awsare",
+    role: "Guidance of Federation",
+    img: "/People/06-vivekji-awsare.jpg",
   },
   {
-    name: "Trishala Nandan Jain",
-    role: "Executive Member",
-    img: "/People/trishala-nandan-jain.jpg",
+    name: "Mr. Rushi Supare",
+    role: "Joint Secretary",
+    img: "/People/07-rushi-supare.jpg",
   },
   {
-    name: "Mohammad Hassan",
-    role: "Executive Member",
-    img: "/People/mohammad-hassan.jpg",
+    name: "Rajkumar",
+    role: "Treasurer",
+    img: "/People/08-rajkumar.jpg",
   },
   {
-    name: "Huidrom Singh",
-    role: "Executive Member",
-    img: "/People/huidrom-singh.jpg",
+    name: "Guru Vijay Sharma",
+    role: "Technical Team Head",
+    img: "/People/09-vijay-sharma.jpg",
   },
   {
-    name: "P. Senthil Nathan",
-    role: "Executive Member",
-    img: "/People/p-senthil-nathan.jpg",
+    name: "S. Bhuvaneswari",
+    role: "Member",
+    img: "/People/10-bhuvaneswari.jpg",
   },
   {
-    name: "K. Harikrishnan",
-    role: "Executive Member",
-    img: "/People/k-harikrishnan.jpg",
+    name: "Guru Romen Singh",
+    role: "Member",
+    img: "/People/11-romen-singh.jpg",
   },
   {
-    name: "Vijay Sharma",
-    role: "Executive Member",
-    img: "/People/vijay-sharma.jpg",
+    name: "Guru Dharmendra Gujer",
+    role: "Member",
+    img: "/People/12-dharmendra-gujer.jpg",
+  },
+  {
+    name: "Board Member",
+    role: "Member",
+    img: "/People/13-member.jpg",
+  },
+  {
+    name: "Guru Mohammad Husen",
+    role: "Member",
+    img: "/People/14-mohammad-husen.jpg",
+  },
+  {
+    name: "Guru Debeheet Gogai",
+    role: "Member",
+    img: "/People/15-debeheet-gogai.jpg",
   },
 ];
 
@@ -80,8 +100,8 @@ export default function GoverningBoardPage() {
               Governing Board
             </h1>
             <p className="mt-4 max-w-2xl text-parchment-500">
-              The council that steers Mardani Khel Ashtedu Akhada Bharat —
-              President, Secretary, and executive members.
+              Officers and members of Mardani Khel — Ashtedu Akhada, in official
+              order.
             </p>
           </Reveal>
         </div>
@@ -99,7 +119,7 @@ export default function GoverningBoardPage() {
             stagger={0.06}
           >
             {board.map((m) => (
-              <StaggerItem key={m.name}>
+              <StaggerItem key={`${m.role}-${m.name}`}>
                 <article className="group overflow-hidden border border-charcoal-700 bg-charcoal-900 transition-colors hover:border-saffron-600/50">
                   <div className="relative aspect-[3/4] overflow-hidden bg-charcoal-800">
                     <AkhadaImage
