@@ -70,19 +70,24 @@ const board = [
     img: "/People/12-dharmendra-gujer.jpg",
   },
   {
-    name: "Board Member",
+    name: "Satendra Rana",
     role: "Member",
-    img: "/People/13-member.jpg",
-  },
-  {
-    name: "Guru Mohammad Husen",
-    role: "Member",
-    img: "/People/14-mohammad-husen.jpg",
+    img: "/People/13-satendra-rana.jpg",
   },
   {
     name: "Guru Debeheet Gogai",
     role: "Member",
     img: "/People/15-debeheet-gogai.jpg",
+  },
+  {
+    name: "Guru Suresh Lavate",
+    role: "Member",
+    img: "/People/16-suresh-lavate.jpg",
+  },
+  {
+    name: "Guru Jagdish Deshmukh",
+    role: "Member",
+    img: "/People/17-jagdish-deshmukh.jpg",
   },
 ];
 
